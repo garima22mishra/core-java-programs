@@ -1,0 +1,35 @@
+package com.mapoperation;
+
+import java.util.*;
+import java.util.Map;
+
+public class MapDemo {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		Map<String,Integer> hs = new HashMap<>(); // Capacity: 17, Load Factor: 0.75
+		hs.get("null");
+		
+		hs.put("one", 1);
+		hs.put("one", 2);
+		hs.put("three", 3);
+		hs.put("four", 4);
+		/*
+		System.out.println(hs.hashCode());
+		System.out.println(hs.containsValue(1));
+		System.out.println(hs.values());
+		
+		Set<Map.Entry<String, Integer>> map1 = hs.entrySet();
+		System.out.println(map1);	//for set view of hashmap hs
+		System.out.println(hs.entrySet()); // same as line no.20
+		
+		Set<String> keys = hs.keySet();
+		System.out.println(keys); // for getting the set view of keys of hashmap hs
+		System.out.println(hs.keySet());
+		*/
+		
+		System.out.println(hs);
+		System.out.println(hs.size());
+	}
+
+}

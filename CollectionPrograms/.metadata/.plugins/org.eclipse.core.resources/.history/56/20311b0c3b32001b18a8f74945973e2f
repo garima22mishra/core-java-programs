@@ -1,0 +1,23 @@
+package com.mapoperation;
+
+import java.util.*;
+import java.util.Map;
+
+public class MapDemo {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		Map<String,Integer> hs = new HashMap<>(); // Capacity: 17, Load Factor: 0.75
+		hs.put("one", 1);
+		hs.put("two", 11);
+		hs.put("three", 111);
+		hs.put("four", 1111);
+		
+		System.out.println(hs.hashCode());
+		System.out.println(hs.containsValue(1));
+		
+		Set<Map.Entry<String, Integer>> map1 = hs.entrySet();
+		System.out.println(map1);
+	}
+
+}
